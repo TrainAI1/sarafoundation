@@ -14,14 +14,10 @@ export function FLIPMissionVisionSection() {
     ],
     mission_heading: "Our Mission",
     mission:
-      "FLIP's mission is to drive transformative change by building a vibrant, global community " +
-      "that supports, mentors, and uplifts women, advocating for equitable opportunities and " +
-      "inclusive practices within the tech industry.",
+      "To empower women and girls across Africa by removing digital barriers, providing access to quality tech education, and creating inclusive pathways toward lifelong learning and economic independence.",
     vision_heading: "Our Vision",
     vision:
-      "FLIP envisions a tech industry where women leaders are pivotal in driving innovation and " +
-      "positive change. We strive to cultivate a diverse and inclusive digital future, where " +
-      "gender equity is achieved and women of all backgrounds have the opportunity to thrive, lead, and inspire.",
+      "A digitally inclusive Africa where every woman regardless of her background or location has equal access to digital tools, knowledge, and opportunities to thrive and transform her community.",
   });
 
   const countries = c.countries as { name: string; flag: string }[];
@@ -32,7 +28,7 @@ export function FLIPMissionVisionSection() {
         {/* Countries */}
         <div className="flex flex-wrap justify-center gap-3 mb-10 md:mb-16 px-4">
           {countries.map((country) => (
-            <span key={country.name} className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+            <span key={country.name} className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text[...]
               {country.name}
             </span>
           ))}
