@@ -110,7 +110,7 @@ export default function AdminTestimonials() {
             <div className="p-3 md:p-4 flex items-start justify-between gap-3">
               <div className="flex-1 min-w-0 cursor-pointer" onClick={() => setEditing(editing === t.id ? null : t.id)}>
                 <div className="flex items-center gap-2 mb-1">
-                  {t.photo && <img src={t.photo} alt={t.name} className="w-8 h-8 rounded-full object-cover" />}
+                  {t.photo && <img src={t.photo} alt={t.name} className="w-8 h-8 rounded-full object-contain" />}
                   <MessageSquare className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="font-medium text-foreground text-sm truncate">{t.name || "New Testimonial"}</span>
                   <div className="flex gap-0.5">

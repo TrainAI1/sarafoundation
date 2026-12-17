@@ -57,7 +57,7 @@ export function CAPHeroSection() {
               <img
                 src={heroImage}
                 alt="CAP Tech Hub session in a university lecture hall with learners and a facilitator"
-                className="w-full h-64 md:h-[25rem] object-cover"
+                className="w-full h-64 md:h-[25rem] object-contain"
                 onError={(e) => {
                   e.currentTarget.src = studentsLabImg;
                 }}

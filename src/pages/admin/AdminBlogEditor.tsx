@@ -262,7 +262,7 @@ export default function AdminBlogEditor() {
               </h3>
               <div className="prose prose-sm max-w-none text-foreground overflow-y-auto max-h-[600px]">
                 {coverImage && (
-                  <img src={coverImage} alt="Cover" className="w-full h-32 object-cover rounded-lg mb-4" />
+                  <img src={coverImage} alt="Cover" className="w-full h-32 object-contain rounded-lg mb-4" />
                 )}
                 {title && <h1 className="text-xl font-bold mb-2">{title}</h1>}
                 {excerpt && <p className="text-muted-foreground text-sm italic mb-4">{excerpt}</p>}

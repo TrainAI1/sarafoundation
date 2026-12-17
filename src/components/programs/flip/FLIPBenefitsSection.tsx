@@ -72,7 +72,7 @@ export function FLIPBenefitsSection() {
               <div className={`card-modern p-5 md:p-6 group h-full flex flex-col relative overflow-hidden ${featured ? "bg-accent border-accent justify-end min-h-64 md:p-8" : ""}`}>
                 {featured && (
                   <>
-                    <img src={featuredImage} alt="Women developing technology skills together" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+                    <img src={featuredImage} alt="Women developing technology skills together" loading="lazy" className="absolute inset-0 h-full w-full object-contain" />
                     <span className="absolute inset-0 bg-accent/80" aria-hidden="true" />
                   </>
                 )}

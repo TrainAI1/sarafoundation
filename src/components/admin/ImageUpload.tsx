@@ -115,7 +115,7 @@ export function ImageUpload({
           <img
             src={displayImage}
             alt={label}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
             onError={(e) => {
               (e.currentTarget as HTMLImageElement).src = "/hero-students.jpg";
             }}

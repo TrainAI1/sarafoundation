@@ -236,7 +236,7 @@ export default function AdminStories() {
               <GripVertical className="w-5 h-5 mt-1 text-muted-foreground cursor-grab flex-shrink-0" aria-label="Drag to reorder" />
               <div className="flex-1 min-w-0 cursor-pointer" onClick={() => setEditing(editing === s.id ? null : s.id)}>
                 <div className="flex items-center gap-2 mb-1">
-                  {s.image && <img src={s.image} alt={s.name} className="w-10 h-8 rounded object-cover flex-shrink-0" />}
+                  {s.image && <img src={s.image} alt={s.name} className="w-10 h-8 rounded object-contain flex-shrink-0" />}
                   <PlayCircle className="w-4 h-4 text-primary flex-shrink-0" />
                   <span className="text-[10px] font-semibold uppercase tracking-wide text-primary px-1.5 py-0.5 rounded bg-primary/10">
                     {s.pathway}

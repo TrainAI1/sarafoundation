@@ -43,7 +43,7 @@ export function CAPBenefitsSection() {
               <div className={`card-modern p-5 md:p-6 h-full flex flex-col relative overflow-hidden ${featured ? "bg-primary border-primary justify-end min-h-64 md:p-8" : ""}`}>
                 {featured && (
                   <>
-                    <img src={featuredImage} alt="CAP participants learning digital skills" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+                    <img src={featuredImage} alt="CAP participants learning digital skills" loading="lazy" className="absolute inset-0 h-full w-full object-contain" />
                     <span className="absolute inset-0 bg-primary/80" aria-hidden="true" />
                   </>
                 )}

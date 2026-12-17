@@ -20,7 +20,7 @@ export function CTASection() {
       <div className="absolute inset-0 bg-primary" />
       {c.bg_image && (
         <div className="absolute inset-0 opacity-30">
-          <img src={c.bg_image} alt="" className="w-full h-full object-cover" />
+          <img src={c.bg_image} alt="" className="w-full h-full object-contain" />
         </div>
       )}
 

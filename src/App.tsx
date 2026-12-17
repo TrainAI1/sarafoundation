@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route, useNavigate } from "react-router-dom";
 import { useEffect, Component, type ReactNode } from "react";
 import { HelmetProvider } from "react-helmet-async";
 import { ScrollToTop } from "./components/ScrollToTop";
+import { SiteFavicon } from "./components/layout/SiteFavicon";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -112,6 +113,7 @@ const App = () => {
             <BrowserRouter>
               <SpaRedirectHandler />
               <ScrollToTop />
+              <SiteFavicon />
               <Routes>
                 <Route path="/" element={<Index />} />
                 <Route path="/about" element={<About />} />

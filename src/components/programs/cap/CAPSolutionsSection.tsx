@@ -54,7 +54,7 @@ export function CAPSolutionsSection() {
             <img
               src={image}
               alt="A CAP learner working on a laptop"
-              className="w-full h-64 md:h-80 object-cover"
+              className="w-full h-64 md:h-80 object-contain"
             />
           </div>
         </div>

@@ -28,7 +28,7 @@ export function FLIPMissionVisionSection() {
         {/* Countries */}
         <div className="flex flex-wrap justify-center gap-3 mb-10 md:mb-16 px-4">
           {countries.map((country) => (
-            <span key={country.name} className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text[...]
+            <span key={country.name} className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
               {country.name}
             </span>
           ))}

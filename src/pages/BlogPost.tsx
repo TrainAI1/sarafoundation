@@ -146,7 +146,7 @@ export default function BlogPostPage() {
               src={assetUrl(post.cover_image)}
               alt={post.title}
               decoding="async"
-              className="w-full rounded-2xl mb-8 object-cover max-h-96"
+              className="w-full rounded-2xl mb-8 object-contain max-h-96"
               onError={(e) => {
                 e.currentTarget.src = studentsLabImg;
               }}
@@ -184,7 +184,7 @@ export default function BlogPostPage() {
                       src={r.cover_image ? assetUrl(r.cover_image) : studentsLabImg}
                       alt={r.title}
                       loading="lazy"
-                      className="w-full h-36 object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-36 object-contain"
                       onError={(e) => { e.currentTarget.src = studentsLabImg; }}
                     />
                     <div className="p-4 flex flex-col flex-1">

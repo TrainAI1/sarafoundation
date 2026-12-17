@@ -182,7 +182,7 @@ export default function Blog() {
                 <img
                   src={heroImage}
                   alt="Sara Foundation Africa community members and partners at a programme event"
-                  className="w-full h-56 md:h-96 object-cover"
+                  className="w-full h-56 md:h-96 object-contain"
                   loading="eager"
                   onError={(e) => {
                     e.currentTarget.src = techEntrepreneurs;
@@ -226,7 +226,7 @@ export default function Blog() {
                           alt={post.title}
                           loading="lazy"
                           decoding="async"
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-contain"
                           onError={(e) => {
                             e.currentTarget.src = studentsLabImg;
                           }}
@@ -236,14 +236,14 @@ export default function Blog() {
                           src={studentsLabImg}
                           alt={post.title}
                           loading="lazy"
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-contain"
                         />
                       )}
                     </div>
                   </Link>
                 ) : (
                   <div className="aspect-video overflow-hidden relative">
-                    <img src={post.image} alt={post.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <img src={post.image} alt={post.title} loading="lazy" className="w-full h-full object-contain" />
                   </div>
                 )}
                 <div className="p-4 md:p-6">

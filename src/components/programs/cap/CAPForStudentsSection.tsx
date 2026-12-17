@@ -57,7 +57,7 @@ export function CAPForStudentsSection() {
               <img
                 src={image}
                 alt="A CAP learner coding during a practical session"
-                className="w-full h-48 object-cover"
+                className="w-full h-48 object-contain"
               />
             </div>
             <div className="card-modern p-5 bg-primary/5 border-l-4 border-l-primary">
