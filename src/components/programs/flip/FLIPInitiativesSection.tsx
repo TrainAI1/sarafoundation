@@ -2,9 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Award, Presentation, Mic2, ArrowRight, Users, LucideIcon } from "lucide-react";
 import womenTechLeaders from "@/assets/women-tech-leaders.jpg";
-import womenCoworking from "@/assets/women-coworking.jpg";
+import flipWomenPresenting from "@/assets/flip-women-presenting.jpg";
 import capWomenGroup from "@/assets/cap-women-group.jpg";
-import fellowshipShowcase from "@/assets/success-stories/linkedin/linkedin-6.jpg.asset.json";
 import womenInTechWorkshop from "@/assets/success-stories/linkedin/linkedin-7.jpg.asset.json";
 import { usePageContent } from "@/hooks/usePageContent";
 import { assetUrl } from "@/lib/assetUrl";
@@ -17,14 +16,18 @@ const initiativeIcons: Record<string, LucideIcon> = {
 };
 
 const initiativeFallbackImages: Record<string, string> = {
-  fellowship: assetUrl(fellowshipShowcase),
+  fellowship: flipWomenPresenting,
   workshops: assetUrl(womenInTechWorkshop),
   conferences: capWomenGroup,
 };
 
-const replacedStockImageFragments: Record<string, string> = {
-  fellowship: "1788947515753-v8zfoonexqs.jpg",
-  workshops: "1788947461217-d1ad1zwnw07.jpg",
+const replacedStockImageFragments: Record<string, string[]> = {
+  fellowship: ["1788947515753-v8zfoonexqs.jpg", "linkedin-6.jpg"],
+  workshops: ["1788947461217-d1ad1zwnw07.jpg"],
+};
+
+const fallbackImageAlts: Record<string, string> = {
+  fellowship: "Women collaborating during a FLIP fellowship learning session",
 };
 
 const defaultInitiatives = [
@@ -93,17 +96,21 @@ export function FLIPInitiativesSection() {
             const Icon = initiativeIcons[initiative.id] ?? Award;
             const fallbackImage = initiativeFallbackImages[initiative.id] ?? womenTechLeaders;
             const savedImage = initiative.image ? assetUrl(initiative.image) : "";
-            const image = savedImage && !savedImage.includes(replacedStockImageFragments[initiative.id])
-              ? savedImage
-              : fallbackImage;
+            const replacedImageFragments = replacedStockImageFragments[initiative.id] ?? [];
+            const usesFallbackImage =
+              !savedImage || replacedImageFragments.some((fragment) => savedImage.includes(fragment));
+            const image = usesFallbackImage ? fallbackImage : savedImage;
+            const imageAlt = usesFallbackImage
+              ? fallbackImageAlts[initiative.id] ?? initiative.imageAlt
+              : initiative.imageAlt;
             return (
               <StaggerItem key={initiative.id ?? initiative.name} variant="fade-up">
               <article className="card-modern overflow-hidden h-full flex flex-col">
                 <img
                   src={image}
-                  alt={initiative.imageAlt}
+                  alt={imageAlt}
                   loading="lazy"
-                  className="w-full h-44 md:h-48 object-cover"
+                  className="w-full h-44 md:h-48 object-contain"
                 />
                 <div className="p-6 flex flex-col flex-1">
                   <span className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-accent/10 text-accent mb-4">

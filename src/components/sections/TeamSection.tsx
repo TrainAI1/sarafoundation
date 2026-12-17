@@ -108,7 +108,7 @@ function TeamMember({ name, role, bio, photo }: TeamMember) {
     <div className="card-modern p-6 md:p-8 text-center group">
       <div className="relative w-20 h-20 md:w-24 md:h-24 mx-auto mb-4 md:mb-6">
         {photo ? (
-          <img src={photo} alt={name} className="absolute inset-0 w-full h-full rounded-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <img src={photo} alt={name} className="absolute inset-0 w-full h-full rounded-full object-contain" />
         ) : (
           <>
             <div className="absolute inset-0 rounded-full bg-primary opacity-80 group-hover:scale-105 transition-transform duration-300" />

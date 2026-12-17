@@ -198,7 +198,7 @@ export default function ProgramGJP() {
                             src={activitiesFeatureImage}
                             alt=""
                             aria-hidden="true"
-                            className="absolute inset-0 w-full h-full object-cover"
+                            className="absolute inset-0 w-full h-full object-contain"
                             loading="lazy"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/75 to-primary/25" />
@@ -314,7 +314,7 @@ export default function ProgramGJP() {
                 <img
                   src={journeysImage}
                   alt="Graduates celebrating after completing their learning journey"
-                  className="w-full h-56 md:h-80 object-cover"
+                  className="w-full h-56 md:h-80 object-contain"
                   loading="lazy"
                   onError={(e) => {
                     e.currentTarget.src = graduatesCelebration;

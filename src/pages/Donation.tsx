@@ -110,7 +110,7 @@ export default function Donation() {
       <section className="pt-24 md:pt-32 pb-12 md:pb-16 bg-primary relative overflow-hidden">
         <div className="absolute inset-0 opacity-30">
           {c.hero_image && (
-            <img src={assetUrl(c.hero_image)} alt="" aria-hidden="true" className="w-full h-full object-cover" />
+            <img src={assetUrl(c.hero_image)} alt="" aria-hidden="true" className="w-full h-full object-contain" />
           )}
         </div>
         <div className="section-container relative z-10">

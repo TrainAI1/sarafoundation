@@ -245,7 +245,7 @@ export default function About() {
                 <img
                   src={hero.hero_image ? assetUrl(hero.hero_image) : prestigeAward}
                   alt="Sara Foundation Africa — London & South East England Prestige Awards 2025/26 winner"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
             </div>
@@ -289,7 +289,7 @@ export default function About() {
                 <img
                   src={assetUrl(story.story_image1 || communityWorkshop)}
                   alt="Participants at a Sara Foundation Africa community workshop"
-                  className="w-full h-48 md:h-64 object-cover"
+                  className="w-full h-48 md:h-64 object-contain"
                   onError={(e) => {
                     e.currentTarget.src = communityWorkshop;
                   }}
@@ -327,7 +327,7 @@ export default function About() {
                 <img
                   src={assetUrl(story.story_image2 || techEntrepreneurs)}
                   alt="Tech entrepreneurs collaborating"
-                  className="w-full h-40 object-cover"
+                  className="w-full h-40 object-contain"
                   onError={(e) => {
                     e.currentTarget.src = techEntrepreneurs;
                   }}
@@ -400,7 +400,7 @@ export default function About() {
                   src={initiative.image}
                   alt={initiative.imageAlt}
                   loading="lazy"
-                  className="w-full h-40 md:h-48 object-cover"
+                  className="w-full h-40 md:h-48 object-contain"
                 />
                 <div className="p-6 md:p-8 flex flex-col flex-1">
                   <h3 className="font-display font-bold text-lg text-foreground mb-3">{initiative.title}</h3>
@@ -501,7 +501,7 @@ export default function About() {
               <div key={member.id} className="card-modern p-4 md:p-6 text-center group">
                 <div className="w-20 h-20 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden mb-3 md:mb-4 group-hover:scale-105 transition-transform ring-4 ring-primary/20">
                   {member.photo ? (
-                    <img src={member.photo} alt={member.name} className="w-full h-full object-cover" />
+                    <img src={member.photo} alt={member.name} className="w-full h-full object-contain" />
                   ) : (
                     <div className="w-full h-full bg-primary/10 flex items-center justify-center">
                       <span className="text-xl md:text-2xl font-bold text-primary">
@@ -532,7 +532,7 @@ export default function About() {
               <div key={advisor.id} className="card-modern p-4 md:p-5 text-center">
                 {advisor.photo ? (
                   <div className="w-12 h-12 md:w-16 md:h-16 mx-auto rounded-full overflow-hidden mb-2 md:mb-3 ring-2 ring-primary/20">
-                    <img src={advisor.photo} alt={advisor.name} className="w-full h-full object-cover" />
+                    <img src={advisor.photo} alt={advisor.name} className="w-full h-full object-contain" />
                   </div>
                 ) : (
                   <div className="w-12 h-12 md:w-16 md:h-16 mx-auto rounded-full bg-primary/10 flex items-center justify-center mb-2 md:mb-3">

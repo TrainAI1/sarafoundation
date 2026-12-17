@@ -213,7 +213,7 @@ export default function Projects() {
                   <img
                     src={heroImage}
                     alt="Evidence of Sara Foundation Africa's impact gathered at a programme event"
-                    className="w-full h-56 md:h-80 object-cover"
+                    className="w-full h-56 md:h-80 object-contain"
                     loading="eager"
                     onError={(e) => {
                       e.currentTarget.src = techEntrepreneurs;
@@ -282,7 +282,7 @@ export default function Projects() {
             <img
               src={levelsImage}
               alt={levelsContent.image_caption_title}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
               loading="lazy"
               onError={(e) => {
                 e.currentTarget.src = communityWorkshop;

@@ -121,7 +121,7 @@ const GetInvolved = () => {
                   <img
                     src={heroImage}
                     alt="Volunteers, mentors and community partners working with Sara Foundation Africa"
-                    className="w-full h-56 md:h-96 object-cover"
+                    className="w-full h-56 md:h-96 object-contain"
                     loading="eager"
                     onError={(e) => { e.currentTarget.src = communityWorkshop; }}
                   />
@@ -200,7 +200,7 @@ const GetInvolved = () => {
               <img
                 src={assetUrl(c.closing_image) || mentorshipSession}
                 alt="A mentor supporting a learner during a Sara Foundation Africa session"
-                className="w-full h-64 md:h-80 object-cover"
+                className="w-full h-64 md:h-80 object-contain"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = mentorshipSession;

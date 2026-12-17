@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import logoWhite from "@/assets/logo-white.png";
 import { usePageContent } from "@/hooks/usePageContent";
+import { assetUrl } from "@/lib/assetUrl";
 import { supabase } from "@/integrations/supabase/client";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
@@ -57,6 +58,7 @@ export function Footer() {
     address_uk: "E14 8AT, London, UK",
     address_ng: "Bafaj Crescent, Awoyaya-Eputu, Ibeju Lekki, Lagos, Nigeria",
     facebook: "https://www.facebook.com/share/17jsnQdbnd/", twitter: "https://x.com/Sarafoundations", linkedin: "https://www.linkedin.com/company/sara-foundation/", instagram: "https://www.instagram.com/sarafoundation.africa", youtube: "https://youtube.com/@sara.foundation", tiktok: "https://www.tiktok.com/@sara.foundation",
+    logoLight: "",
   });
 
   const handleFooterSubscribe = async () => {
@@ -75,9 +77,9 @@ export function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <Link to="/" className="inline-block mb-6">
               <img 
-                src={logoWhite} 
+                src={settings.logoLight ? assetUrl(settings.logoLight) : logoWhite}
                 alt="Sara Foundation Africa" 
-                className="h-10 md:h-12 w-auto"
+                className="h-10 md:h-12 w-auto object-contain"
               />
             </Link>
             <p className="text-white/60 text-sm mb-8 leading-relaxed">

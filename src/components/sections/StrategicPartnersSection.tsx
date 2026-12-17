@@ -103,7 +103,7 @@ export function StrategicPartnersSection() {
                       src={imgSrc}
                       alt={partner.name}
                       loading="lazy"
-                      className="w-full h-full object-contain group-hover/card:scale-105 transition-transform duration-300"
+                      className="w-full h-full object-contain"
                     />
                   ) : (
                     <Handshake className="w-8 h-8 text-muted-foreground" />

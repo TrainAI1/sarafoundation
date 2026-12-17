@@ -2,6 +2,8 @@ import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { usePageContent } from "@/hooks/usePageContent";
+import { assetUrl } from "@/lib/assetUrl";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -31,6 +33,7 @@ export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const { data: settings } = usePageContent("site-settings", { logoDark: "" });
   const menuRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
 
@@ -89,9 +92,9 @@ export function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <img
-              src={logoDark}
+              src={settings.logoDark ? assetUrl(settings.logoDark) : logoDark}
               alt="Sara Foundation Africa — home"
-              className="h-12 md:h-16 w-auto"
+              className="h-12 md:h-16 w-auto object-contain"
             />
           </Link>
 

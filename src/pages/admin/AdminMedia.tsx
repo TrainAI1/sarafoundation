@@ -113,7 +113,7 @@ export default function AdminMedia() {
             <div key={file.name} className="card-modern overflow-hidden group">
               <div className="aspect-square bg-secondary/50 flex items-center justify-center overflow-hidden">
                 {isImage(file.name) ? (
-                  <img src={getPublicUrl(file.name)} alt={file.name} className="w-full h-full object-cover" loading="lazy" />
+                  <img src={getPublicUrl(file.name)} alt={file.name} className="w-full h-full object-contain" loading="lazy" />
                 ) : (
                   <Image className="w-8 h-8 text-muted-foreground" />
                 )}

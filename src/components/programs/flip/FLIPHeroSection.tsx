@@ -62,7 +62,7 @@ export function FLIPHeroSection() {
               <img
                 src={heroImage}
                 alt="Women taking part in a FLIP learning and mentoring session"
-                className="w-full h-72 md:h-[27rem] object-cover"
+                className="w-full h-72 md:h-[27rem] object-contain"
                 onError={(e) => {
                   e.currentTarget.src = womenTechLeaders;
                 }}

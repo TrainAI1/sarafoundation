@@ -26,15 +26,16 @@ import graduatesCelebration from "@/assets/graduates-celebration.jpg";
 import communityWorkshop from "@/assets/community-workshop.jpg";
 import womenCoworking from "@/assets/women-coworking.jpg";
 import flipWomanWhiteboard from "@/assets/flip-woman-whiteboard.jpg";
+import flipWomenPresenting from "@/assets/flip-women-presenting.jpg";
 import mentorshipSession from "@/assets/mentorship-session.jpg";
 import partnershipMeeting from "@/assets/partnership-meeting.jpg";
+import techConferenceSpeaker from "@/assets/tech-conference-speaker.jpg";
 import capImpactPhoto from "@/assets/events/DSC_3145.jpg.asset.json";
 import capImpactLearners from "@/assets/cap-impact-learners.jpg";
 import aboutEjpPhoto from "@/assets/tech-conference.jpg";
 import flipImpactPhoto from "@/assets/events/DSC_3379.jpg.asset.json";
 import linkedinCareerPaths from "@/assets/success-stories/linkedin/linkedin-3.jpg.asset.json";
 import linkedinProfessionalDevelopment from "@/assets/success-stories/linkedin/linkedin-4.jpg.asset.json";
-import linkedinFellowshipShowcase from "@/assets/success-stories/linkedin/linkedin-6.jpg.asset.json";
 import linkedinWorkshopLeadership from "@/assets/success-stories/linkedin/linkedin-7.jpg.asset.json";
 import linkedinWorkshopBranding from "@/assets/success-stories/linkedin/linkedin-8.jpg.asset.json";
 
@@ -712,7 +713,7 @@ const defaultPages: PageDef[] = [
       { key: "image", label: "Image", type: "image", placeholder: "" },
       { key: "imageAlt", label: "Image Alt Text", type: "text", placeholder: "" },
     ], defaultItem: { id: "", name: "", description: "", evidence: "", image: "", imageAlt: "" }, defaultItems: [
-      { id: "fellowship", name: "FLIP Fellowship", description: "A structured fellowship combining tailored learning, mentoring and a capstone project.", evidence: "57 women across fellowship and mentorship activity · 5 Cohort 1 capstone projects", image: assetUrl(linkedinFellowshipShowcase), imageAlt: "Sara Foundation FLIP fellowship talent presentation showcase announcement" },
+      { id: "fellowship", name: "FLIP Fellowship", description: "A structured fellowship combining tailored learning, mentoring and a capstone project.", evidence: "57 women across fellowship and mentorship activity · 5 Cohort 1 capstone projects", image: flipWomenPresenting, imageAlt: "Women collaborating during a FLIP fellowship learning session" },
       { id: "workshops", name: "FLIP Workshops", description: "Practical sessions on personal brand, leadership and career progression, led by women working in technology.", evidence: "3 workshops · 108 recorded attendances", image: assetUrl(linkedinWorkshopLeadership), imageAlt: "Sara Foundation Women in Tech leadership workshop announcement" },
       { id: "conferences", name: "FLIP Conferences", description: "Community gatherings that bring participants, speakers and panellists together to share knowledge.", evidence: "FLIP Conference 1.0 · 93 women attended · 2 speakers and 4 panellists", image: capWomenGroup, imageAlt: "Attendees at FLIP Conference 1.0" },
     ]},
@@ -931,6 +932,7 @@ const defaultPages: PageDef[] = [
     { key: "hero_headline", label: "Hero Headline", type: "text", placeholder: "Partner with Sara Foundation Africa" },
     { key: "hero_description", label: "Hero Description", type: "textarea", placeholder: "We work with universities, community organisations, educators, funders, employers and other suitable partners." },
     { key: "hero_image", label: "Hero Image", type: "image", placeholder: partnershipMeeting },
+    { key: "image_break_image", label: "Image Break Photo", type: "image", placeholder: techConferenceSpeaker },
     { key: "image_break_text", label: "Image Break Quote", type: "text", placeholder: "Together, we create lasting impact across Africa" },
     { key: "impact_areas", label: "Collective Impact Stats", type: "list", itemLabel: "Stat", itemFields: [
       { key: "value", label: "Value", type: "text", placeholder: "" },

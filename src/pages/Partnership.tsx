@@ -62,6 +62,7 @@ export default function Partnership() {
     hero_headline: "Partner with Sara Foundation Africa",
     hero_description: "We work with universities, community organisations, educators, funders, employers, technology organisations and other suitable partners where collaboration helps further our charitable purposes. Our trustees retain responsibility for programme decisions, beneficiary selection, partner due diligence and the use of charitable resources.",
     hero_image: "",
+    image_break_image: "",
     image_break_text: "Together, we create lasting impact across Africa",
     impact_areas: impactAreasDefault,
     partner_types: partnerTypesDefault,
@@ -102,7 +103,7 @@ export default function Partnership() {
           <img
             src={c.hero_image ? assetUrl(c.hero_image) : partnershipMeeting}
             alt="Partnership meeting"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
             onError={(e) => {
               e.currentTarget.src = partnershipMeeting;
             }}
@@ -214,9 +215,9 @@ export default function Partnership() {
       {/* Image Break */}
       <section className="relative h-48 md:h-64 overflow-hidden">
         <img 
-          src={techConferenceSpeaker} 
+          src={c.image_break_image ? assetUrl(c.image_break_image) : techConferenceSpeaker}
           alt="Tech conference speaker"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-contain"
         />
         <div className="absolute inset-0 bg-primary/60" />
         <div className="absolute inset-0 flex items-center justify-center">

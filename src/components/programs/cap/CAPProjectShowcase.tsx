@@ -211,7 +211,7 @@ export function CAPProjectShowcase() {
                         <img
                           src={imgSrc}
                           alt={`${project.name} project screenshot/photo`}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-contain"
                           loading="lazy"
                           onError={(e) => {
                             e.currentTarget.src = fallbackImg;

@@ -246,7 +246,7 @@ export default function AdminHeroCards() {
                     <span>Stat</span>
                   </div>
                 ) : card.src ? (
-                  <img src={card.src} alt={card.name} className="w-12 h-12 rounded-xl object-cover flex-shrink-0" />
+                  <img src={card.src} alt={card.name} className="w-12 h-12 rounded-xl object-contain flex-shrink-0" />
                 ) : (
                   <div className="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-muted-foreground flex-shrink-0">
                     <Layers className="w-5 h-5" />

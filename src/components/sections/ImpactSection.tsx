@@ -63,7 +63,7 @@ export function ImpactSection() {
               <img
                 src={featuredImage}
                 alt="Participants at a Sara Foundation Africa knowledge session"
-                className="w-full h-56 md:h-72 object-cover"
+                className="w-full h-56 md:h-72 object-contain"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = studentsLabImg;
