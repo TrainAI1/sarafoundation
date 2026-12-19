@@ -53,7 +53,7 @@ export function FLIPGenderGapSection() {
             <img
               src={image}
               alt="Sara Foundation Women in Tech workshop announcement"
-              className="w-full h-48 md:h-64 object-contain"
+              className="w-full h-48 md:h-64 object-cover"
               onError={(e) => {
                 e.currentTarget.src = fallbackImage;
               }}

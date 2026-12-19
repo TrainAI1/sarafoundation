@@ -62,7 +62,7 @@ export function MissionSection() {
               <img
                 src={c.image1 ? assetUrl(c.image1) : assetUrl(adultLearnerImg)}
                 alt="CAP participant listening during a Sara Foundation Africa session"
-                className="w-full h-40 md:h-56 object-contain rounded-2xl shadow-lg"
+                className="w-full h-40 md:h-56 object-cover rounded-2xl shadow-lg"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = communityWorkshop;
@@ -71,7 +71,7 @@ export function MissionSection() {
               <img
                 src={c.image2 ? assetUrl(c.image2) : assetUrl(professionalLearningImg)}
                 alt="Attendees at a Sara Foundation Africa campus session"
-                className="w-full h-40 md:h-56 object-contain rounded-2xl shadow-lg mt-6"
+                className="w-full h-40 md:h-56 object-cover rounded-2xl shadow-lg mt-6"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = techEntrepreneurs;

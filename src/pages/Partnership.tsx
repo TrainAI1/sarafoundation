@@ -103,7 +103,7 @@ export default function Partnership() {
           <img
             src={c.hero_image ? assetUrl(c.hero_image) : partnershipMeeting}
             alt="Partnership meeting"
-            className="w-full h-full object-contain"
+            className="w-full h-full object-cover"
             onError={(e) => {
               e.currentTarget.src = partnershipMeeting;
             }}
@@ -217,7 +217,7 @@ export default function Partnership() {
         <img 
           src={c.image_break_image ? assetUrl(c.image_break_image) : techConferenceSpeaker}
           alt="Tech conference speaker"
-          className="w-full h-full object-contain"
+          className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-primary/60" />
         <div className="absolute inset-0 flex items-center justify-center">

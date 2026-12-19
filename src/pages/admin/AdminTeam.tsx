@@ -125,7 +125,7 @@ export default function AdminTeam() {
             <div className="p-3 md:p-4 flex items-center justify-between gap-3 cursor-pointer" onClick={() => setEditing(editing === m.id ? null : m.id)}>
               <div className="flex items-center gap-3 min-w-0">
                 {m.photo ? (
-                  <img src={m.photo} alt={m.name} className="w-10 h-10 rounded-full object-contain flex-shrink-0" />
+                  <img src={m.photo} alt={m.name} className="w-10 h-10 rounded-full object-cover flex-shrink-0" />
                 ) : (
                   <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0">
                     <span className="text-xs font-bold text-primary">{m.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}</span>

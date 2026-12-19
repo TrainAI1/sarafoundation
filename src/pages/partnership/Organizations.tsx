@@ -12,6 +12,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { usePageContent } from "@/hooks/usePageContent";
+import { assetUrl } from "@/lib/assetUrl";
 
 import scintillaImg from "@/assets/partners/scintilla.jpg";
 import familyImg from "@/assets/partners/farmily.jpg";
@@ -83,6 +84,7 @@ export default function Organizations() {
   const { data: c } = usePageContent("partnership-organizations", {
     hero_headline: "Partner with Sara Foundation Africa",
     hero_description: "We are a non-profit organization established to promote SDG 4, SDG 5 and SDG 8 in Africa with a focus on technology and entrepreneurship.",
+    partners: strategicPartners,
     what_we_offer: whatWeOfferDefault,
     partner_categories: partnerCategoriesDefault,
     process: partnershipProcessDefault,
@@ -90,6 +92,7 @@ export default function Organizations() {
   });
 
   const whatWeOffer = c.what_we_offer as typeof whatWeOfferDefault;
+  const partners = c.partners as typeof strategicPartners;
   const partnerCategories = (c.partner_categories as typeof partnerCategoriesDefault).map((item, i) => ({
     ...item,
     benefits: item.benefits.split("\n").map((b) => b.trim()).filter(Boolean),
@@ -163,10 +166,10 @@ export default function Organizations() {
           <div className="max-w-5xl mx-auto">
             <div className="overflow-x-auto pb-4 -mx-4 px-4">
               <div className="flex gap-4" style={{ minWidth: 'max-content' }}>
-                {strategicPartners.map((partner) => (
+                {partners.map((partner) => (
                   <div key={partner.name} className="flex-shrink-0 w-[200px] md:w-[240px] p-4 md:p-5 rounded-xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-md transition-all text-center">
                     <div className="w-16 h-16 md:w-20 md:h-20 mx-auto rounded-xl bg-background border border-border flex items-center justify-center mb-3 overflow-hidden p-2">
-                      <img src={partner.image} alt={partner.name} className="w-full h-full object-contain" />
+                      <img src={assetUrl(partner.image)} alt={`${partner.name} logo`} className="w-full h-full object-contain" />
                     </div>
                     <p className="font-semibold text-foreground text-sm md:text-base truncate">{partner.name}</p>
                     <p className="text-muted-foreground text-xs md:text-sm">{partner.type}</p>

@@ -87,7 +87,7 @@ export function SuccessStoriesSection({ id, linkToImpact = true, audience, showA
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
-                      className="absolute inset-0 w-full h-full object-contain"
+                      className="absolute inset-0 w-full h-full object-cover"
                       onError={(e) => { e.currentTarget.src = fallbackStoryThumbs[s.pathway]; }}
                     />
                     <span className="absolute inset-0 bg-black/20 group-hover:bg-black/35 transition-colors" aria-hidden="true" />
@@ -102,7 +102,7 @@ export function SuccessStoriesSection({ id, linkToImpact = true, audience, showA
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
-                      className="absolute inset-0 w-full h-full object-contain"
+                      className="absolute inset-0 w-full h-full object-cover"
                       onError={(e) => { e.currentTarget.src = fallbackStoryThumbs[s.pathway]; }}
                     />
                     <span className="absolute inset-0 bg-black/20" aria-hidden="true" />

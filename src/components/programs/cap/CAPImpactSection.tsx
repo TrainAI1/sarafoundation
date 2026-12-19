@@ -45,7 +45,7 @@ export function CAPImpactSection() {
               <img
                 src={featuredImage}
                 alt="CAP learners standing together with their notebooks after a practical learning session"
-                className="w-full h-56 md:h-72 object-contain"
+                className="w-full h-56 md:h-72 object-cover"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = capImpactLearners;

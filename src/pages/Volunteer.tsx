@@ -137,7 +137,7 @@ export default function Volunteer() {
                 <img
                   src={c.hero_image ? assetUrl(c.hero_image) : volunteerHero}
                   alt="Women presenting during a Sara Foundation session"
-                  className="w-full h-64 md:h-[26rem] object-contain"
+                  className="w-full h-64 md:h-[26rem] object-cover"
                   loading="eager"
                   onError={(e) => { e.currentTarget.src = volunteerHero; }}
                 />
@@ -177,7 +177,7 @@ export default function Volunteer() {
             ].map((img) => (
               <StaggerItem key={img.src} variant="fade-up">
                 <div className="rounded-2xl overflow-hidden shadow-lg">
-                  <img src={img.src} alt={img.alt} loading="lazy" className="w-full h-48 md:h-56 object-contain" onError={(e) => { e.currentTarget.src = img.fallback; }} />
+                  <img src={img.src} alt={img.alt} loading="lazy" className="w-full h-48 md:h-56 object-cover" onError={(e) => { e.currentTarget.src = img.fallback; }} />
                 </div>
               </StaggerItem>
             ))}
@@ -210,7 +210,7 @@ export default function Volunteer() {
                   src={c.form_image ? assetUrl(c.form_image) : volunteerForm}
                   alt="Students working together in a technology lab"
                   loading="lazy"
-                  className="w-full h-full min-h-[28rem] object-contain"
+                  className="w-full h-full min-h-[28rem] object-cover"
                   onError={(e) => { e.currentTarget.src = volunteerForm; }}
                 />
               </div>

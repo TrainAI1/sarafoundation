@@ -38,6 +38,14 @@ import linkedinCareerPaths from "@/assets/success-stories/linkedin/linkedin-3.jp
 import linkedinProfessionalDevelopment from "@/assets/success-stories/linkedin/linkedin-4.jpg.asset.json";
 import linkedinWorkshopLeadership from "@/assets/success-stories/linkedin/linkedin-7.jpg.asset.json";
 import linkedinWorkshopBranding from "@/assets/success-stories/linkedin/linkedin-8.jpg.asset.json";
+import scintillaPartner from "@/assets/partners/scintilla.jpg";
+import farmilyPartner from "@/assets/partners/farmily.jpg";
+import alxPartner from "@/assets/partners/alx.png";
+import kadarabritePartner from "@/assets/partners/kadarabrite.png";
+import trainaiPartner from "@/assets/partners/trainai.png";
+import nanaadePartner from "@/assets/partners/nanaade.jpg";
+import platformhubPartner from "@/assets/partners/platformhub.jpg";
+import unilagLogo from "@/assets/logos/unilag.png";
 
 type Page = Tables<"pages">;
 
@@ -971,6 +979,44 @@ const defaultPages: PageDef[] = [
     { key: "hero_headline", label: "Hero Headline", type: "text", placeholder: "Partner with Sara Foundation Africa" },
     { key: "hero_description", label: "Hero Description", type: "textarea", placeholder: "Partnering with Sara Foundation Africa can provide universities with access to talent pools and networking opportunities." },
     { key: "hero_description2", label: "Hero Sub-description", type: "textarea", placeholder: "CAP is an initiative aimed at establishing tech clubs across African universities." },
+    { key: "universities", label: "Partner University Logos", type: "list", itemLabel: "University", itemFields: [
+      { key: "name", label: "Name", type: "text", placeholder: "" },
+      { key: "country", label: "Country", type: "text", placeholder: "" },
+      { key: "logo", label: "Logo", type: "image", placeholder: "" },
+    ], defaultItem: { name: "", country: "", logo: "" }, defaultItems: [
+      { name: "University of Ilorin", country: "Nigeria", logo: "" },
+      { name: "University of Lagos", country: "Nigeria", logo: unilagLogo },
+      { name: "University of Abuja", country: "Nigeria", logo: "" },
+      { name: "University of Ibadan", country: "Nigeria", logo: "" },
+      { name: "Federal University of Technology, Akure", country: "Nigeria", logo: "" },
+      { name: "Ajayi Crowther University", country: "Nigeria", logo: "" },
+      { name: "Ahmadu Bello University, Zaria", country: "Nigeria", logo: "" },
+      { name: "Adeniran Ogunsanya College of Education", country: "Nigeria", logo: "" },
+      { name: "American Caregiving University", country: "South Africa", logo: "" },
+      { name: "Babcock University", country: "Nigeria", logo: "" },
+      { name: "Benue State University", country: "Nigeria", logo: "" },
+      { name: "Cavendish University", country: "Zambia", logo: "" },
+      { name: "Evans University", country: "Uganda", logo: "" },
+      { name: "Federal Polytechnic Ilaro", country: "Nigeria", logo: "" },
+      { name: "Federal University Lokoja", country: "Nigeria", logo: "" },
+      { name: "Federal University of Oye Ekiti", country: "Nigeria", logo: "" },
+      { name: "Gateway Polytechnic Saapade", country: "Nigeria", logo: "" },
+      { name: "Kumasi Technical University", country: "Ghana", logo: "" },
+      { name: "Ladoke Akintola University of Technology", country: "Nigeria", logo: "" },
+      { name: "Lagos State University", country: "Nigeria", logo: "" },
+      { name: "Makerere University", country: "Uganda", logo: "" },
+      { name: "Micheal Okpara University of Agriculture", country: "Nigeria", logo: "" },
+      { name: "Modibbo Adama University, Yola", country: "Nigeria", logo: "" },
+      { name: "Mutesal Royal University", country: "Uganda", logo: "" },
+      { name: "Narok University", country: "Kenya", logo: "" },
+      { name: "National Open University of Nigeria", country: "Nigeria", logo: "" },
+      { name: "Obafemi Awolowo University", country: "Nigeria", logo: "" },
+      { name: "Polytechnic of Ibadan", country: "Nigeria", logo: "" },
+      { name: "Global Wealth University", country: "Togo", logo: "" },
+      { name: "University of Maiduguri", country: "Nigeria", logo: "" },
+      { name: "University of Nigeria, Nsukka", country: "Nigeria", logo: "" },
+      { name: "Asteven Energy Institute", country: "Nigeria", logo: "" },
+    ]},
     { key: "benefits", label: "Benefits", type: "list", itemLabel: "Benefit", itemFields: [
       { key: "number", label: "Number", type: "text", placeholder: "" },
       { key: "title", label: "Title", type: "text", placeholder: "" },
@@ -1029,6 +1075,19 @@ const defaultPages: PageDef[] = [
     categoryLabel: "Partnerships", title: "Corporate & Non-Profit Organizations", icon: Handshake, previewPath: "/partnership/organizations", fields: [
     { key: "hero_headline", label: "Hero Headline", type: "text", placeholder: "Partner with Sara Foundation Africa" },
     { key: "hero_description", label: "Hero Description", type: "textarea", placeholder: "We are a non-profit organization established to promote SDG 4, SDG 5 and SDG 8 in Africa." },
+    { key: "partners", label: "Partner Logos", type: "list", itemLabel: "Partner", itemFields: [
+      { key: "name", label: "Name", type: "text", placeholder: "" },
+      { key: "image", label: "Logo", type: "image", placeholder: "" },
+      { key: "type", label: "Partner Type", type: "text", placeholder: "" },
+    ], defaultItem: { name: "", image: "", type: "" }, defaultItems: [
+      { name: "Scintilla Innovations", image: scintillaPartner, type: "Innovation Partner" },
+      { name: "Farmily", image: farmilyPartner, type: "AgriTech Partner" },
+      { name: "ALX", image: alxPartner, type: "Education Partner" },
+      { name: "KàdàràBrite", image: kadarabritePartner, type: "Tech Partner" },
+      { name: "Train AI", image: trainaiPartner, type: "EdTech Partner" },
+      { name: "Nanaade", image: nanaadePartner, type: "Creative Partner" },
+      { name: "Platform Hub", image: platformhubPartner, type: "Community Partner" },
+    ]},
     { key: "what_we_offer", label: "What We Offer", type: "list", itemLabel: "Item", itemFields: [
       { key: "title", label: "Title", type: "text", placeholder: "" },
       { key: "description", label: "Description", type: "textarea", placeholder: "" },
@@ -1077,6 +1136,19 @@ const defaultPages: PageDef[] = [
     { key: "hero_headline", label: "Hero Headline", type: "text", placeholder: "Sponsor Our Mission" },
     { key: "hero_description", label: "Hero Description", type: "textarea", placeholder: "We are a non-profit organization established to promote SDG 5 and SDG 8 in Africa." },
     { key: "hero_description2", label: "Hero Sub-description", type: "textarea", placeholder: "Through CAP, we establish tech hubs. Through FLIP, we empower women tech professionals." },
+    { key: "sponsors", label: "Sponsor Logos", type: "list", itemLabel: "Sponsor", itemFields: [
+      { key: "name", label: "Name", type: "text", placeholder: "" },
+      { key: "image", label: "Logo", type: "image", placeholder: "" },
+      { key: "tier", label: "Partner Tier", type: "text", placeholder: "" },
+    ], defaultItem: { name: "", image: "", tier: "" }, defaultItems: [
+      { name: "Scintilla Innovations", image: scintillaPartner, tier: "Strategic Partner" },
+      { name: "Farmily", image: farmilyPartner, tier: "Program Sponsor" },
+      { name: "ALX", image: alxPartner, tier: "Education Partner" },
+      { name: "KàdàràBrite", image: kadarabritePartner, tier: "Innovation Partner" },
+      { name: "Train AI", image: trainaiPartner, tier: "EdTech Partner" },
+      { name: "Nanaade", image: nanaadePartner, tier: "Creative Partner" },
+      { name: "Platform Hub", image: platformhubPartner, tier: "Community Partner" },
+    ]},
     { key: "sponsor_benefits", label: "Sponsor Benefits", type: "list", itemLabel: "Benefit", itemFields: [
       { key: "number", label: "Number", type: "text", placeholder: "" },
       { key: "title", label: "Title", type: "text", placeholder: "" },

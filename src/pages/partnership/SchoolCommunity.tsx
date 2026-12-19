@@ -12,11 +12,9 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { usePageContent } from "@/hooks/usePageContent";
+import { assetUrl } from "@/lib/assetUrl";
 
 import unilagLogo from "@/assets/logos/unilag.png";
-import uonLogo from "@/assets/logos/uon.png";
-import ashesiLogo from "@/assets/logos/ashesi.png";
-import uctLogo from "@/assets/logos/uct.png";
 
 // Icons are matched to the saved list by position and are not admin-editable.
 const benefitIcons = [BookOpen, Users, Lightbulb, Eye];
@@ -123,6 +121,7 @@ export default function SchoolCommunity() {
     eligibility_criteria: eligibilityCriteriaDefault,
     application_steps: applicationStepsDefault,
     faqs: faqsDefault,
+    universities: partnerUniversities,
   });
 
   const benefits = (c.benefits as typeof benefitsDefault).map((item, i) => ({
@@ -133,6 +132,7 @@ export default function SchoolCommunity() {
   const eligibilityCriteria = (c.eligibility_criteria as typeof eligibilityCriteriaDefault).map((item) => item.text);
   const applicationSteps = c.application_steps as typeof applicationStepsDefault;
   const faqs = c.faqs as typeof faqsDefault;
+  const universities = c.universities as typeof partnerUniversities;
 
   return (
     <div className="min-h-screen bg-background">
@@ -205,11 +205,11 @@ export default function SchoolCommunity() {
           <div className="max-w-5xl mx-auto">
             <div className="overflow-x-auto pb-4 -mx-4 px-4">
               <div className="flex gap-4" style={{ minWidth: 'max-content' }}>
-                {partnerUniversities.map((uni) => (
+                {universities.map((uni) => (
                   <div key={uni.name} className="flex-shrink-0 w-[200px] md:w-[240px] p-4 md:p-5 rounded-xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-md transition-all text-center">
                     <div className="w-14 h-14 md:w-16 md:h-16 mx-auto rounded-xl bg-primary/10 flex items-center justify-center mb-3 overflow-hidden">
                       {uni.logo ? (
-                        <img src={uni.logo} alt={uni.name} className="w-11 h-11 md:w-12 md:h-12 object-contain" />
+                        <img src={assetUrl(uni.logo)} alt={`${uni.name} logo`} className="w-11 h-11 md:w-12 md:h-12 object-contain" />
                       ) : (
                         <GraduationCap className="w-7 h-7 text-primary" />
                       )}
@@ -220,7 +220,7 @@ export default function SchoolCommunity() {
                 ))}
               </div>
             </div>
-            <p className="text-center text-muted-foreground text-xs mt-3">Scroll horizontally to see all {partnerUniversities.length} partner universities →</p>
+            <p className="text-center text-muted-foreground text-xs mt-3">Scroll horizontally to see all {universities.length} partner universities →</p>
           </div>
         </div>
       </section>

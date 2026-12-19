@@ -12,6 +12,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { usePageContent } from "@/hooks/usePageContent";
+import { assetUrl } from "@/lib/assetUrl";
 
 import scintillaImg from "@/assets/partners/scintilla.jpg";
 import familyImg from "@/assets/partners/farmily.jpg";
@@ -100,6 +101,7 @@ export default function Sponsors() {
     hero_headline: "Sponsor Our Mission",
     hero_description: "We are a non-profit organization established to promote SDG 5 and SDG 8 in Africa with a focus on technology and entrepreneurship. Our goal is to foster Diversity, Equity and Inclusion in technology and accelerate tech opportunities in Africa leveraging our initiatives: the Community Access & Participation Pathway (CAP) and Female Learning & Inclusion Pathway (FLIP).",
     hero_description2: "Through CAP, we establish tech hubs across African universities. Through FLIP, we empower women tech professionals and tech founders for continued success in Africa.",
+    sponsors: currentSponsors,
     sponsor_benefits: sponsorBenefitsDefault,
     sponsorship_tiers: sponsorshipTiersDefault,
     process: sponsorProcessDefault,
@@ -111,6 +113,7 @@ export default function Sponsors() {
     benefits: item.benefits.split("\n").map((b) => b.trim()).filter(Boolean),
     ...(sponsorBenefitMeta[i] || sponsorBenefitMeta[sponsorBenefitMeta.length - 1]),
   }));
+  const sponsors = c.sponsors as typeof currentSponsors;
   const sponsorshipTiers = (c.sponsorship_tiers as typeof sponsorshipTiersDefault).map((tier) => ({
     ...tier,
     perks: tier.perks.split("\n").map((p) => p.trim()).filter(Boolean),
@@ -186,10 +189,10 @@ export default function Sponsors() {
           <div className="max-w-5xl mx-auto">
             <div className="overflow-x-auto pb-4 -mx-4 px-4">
               <div className="flex gap-4" style={{ minWidth: 'max-content' }}>
-                {currentSponsors.map((sponsor) => (
+                {sponsors.map((sponsor) => (
                   <div key={sponsor.name} className="flex-shrink-0 w-[200px] md:w-[240px] p-4 md:p-5 rounded-xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-md transition-all text-center">
                     <div className="w-16 h-16 md:w-20 md:h-20 mx-auto rounded-xl bg-background border border-border flex items-center justify-center mb-3 overflow-hidden p-2">
-                      <img src={sponsor.image} alt={sponsor.name} className="w-full h-full object-contain" />
+                      <img src={assetUrl(sponsor.image)} alt={`${sponsor.name} logo`} className="w-full h-full object-contain" />
                     </div>
                     <p className="font-semibold text-foreground text-sm md:text-base truncate">{sponsor.name}</p>
                     <p className="text-muted-foreground text-xs md:text-sm">{sponsor.tier}</p>

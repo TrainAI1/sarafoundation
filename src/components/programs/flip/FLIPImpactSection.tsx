@@ -49,7 +49,7 @@ export function FLIPImpactSection() {
               <img
                 src={featuredImage}
                 alt="Women taking part in a FLIP fellowship, mentorship or workshop session"
-                className="w-full h-56 md:h-72 object-contain"
+                className="w-full h-56 md:h-72 object-cover"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = womenCoworking;
