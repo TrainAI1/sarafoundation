@@ -109,7 +109,7 @@ export function FLIPCapstoneShowcase() {
                         <img
                           src={imgSrc}
                           alt={`${item.name} - ${item.project}`}
-                          className="w-full h-full object-contain"
+                          className="w-full h-full object-cover"
                           loading="lazy"
                           onError={(e) => {
                             e.currentTarget.src = fallbackImg;

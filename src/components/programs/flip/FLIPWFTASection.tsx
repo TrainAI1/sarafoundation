@@ -86,7 +86,7 @@ export function FLIPWFTASection() {
               <img
                 src={image}
                 alt="Sara Foundation professional development session announcement"
-                className="w-full h-48 md:h-64 object-contain"
+                className="w-full h-48 md:h-64 object-cover"
                 onError={(e) => {
                   e.currentTarget.src = fallbackImage;
                 }}

@@ -67,7 +67,7 @@ export function FLIPWPTASection() {
               <img
                 src={image}
                 alt="Sara Foundation career paths session announcement"
-                className="w-full h-48 md:h-64 object-contain"
+                className="w-full h-48 md:h-64 object-cover"
                 onError={(e) => {
                   e.currentTarget.src = fallbackImage;
                 }}

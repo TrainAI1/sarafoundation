@@ -58,7 +58,7 @@ export function CAPForSchoolsSection() {
               <img
                 src={image}
                 alt="Young people collaborating at a CAP Tech Hub"
-                className="w-full h-48 object-contain"
+                className="w-full h-48 object-cover"
               />
             </div>
             <div className="card-modern p-5 bg-primary/5 border-l-4 border-l-primary">

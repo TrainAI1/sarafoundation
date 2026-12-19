@@ -195,7 +195,7 @@ const OurWork = () => {
                     src={pathway.image}
                     alt={pathway.imageAlt}
                     loading="lazy"
-                    className="w-full h-44 md:h-52 object-contain"
+                    className="w-full h-44 md:h-52 object-cover"
                   />
                   <div className="p-6 md:p-8 flex flex-col flex-1">
                     <div className="flex items-center gap-3 mb-3">

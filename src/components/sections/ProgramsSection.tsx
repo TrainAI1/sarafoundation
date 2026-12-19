@@ -94,7 +94,7 @@ export function ProgramsSection() {
                     src={pathway.image}
                     alt={pathway.imageAlt}
                     loading="lazy"
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-cover"
                     onError={(e) => {
                       e.currentTarget.src = pathway.id === 'flip' ? womenTechLeaders : pathway.id === 'ejp' ? graduatesCelebration : studentsLabImg;
                     }}

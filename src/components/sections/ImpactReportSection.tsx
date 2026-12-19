@@ -128,7 +128,7 @@ export function ImpactReportSection({ id }: ImpactReportSectionProps = {}) {
               <img
                 src={featuredImage}
                 alt="CAP Tech Hub cohort group photo at a Sara Foundation Africa event"
-                className="w-full h-64 md:h-96 object-contain"
+                className="w-full h-64 md:h-96 object-cover"
                 loading="lazy"
                 onError={(e) => {
                   e.currentTarget.src = graduatesCelebration;

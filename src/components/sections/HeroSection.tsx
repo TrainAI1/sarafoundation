@@ -178,7 +178,7 @@ export function HeroSection() {
                         // the real lowercase HTML attribute instead so it actually reaches the <img> tag.
                         {...({ fetchpriority: i === 0 ? "high" : "auto" } as unknown as React.ImgHTMLAttributes<HTMLImageElement>)}
                         decoding="async"
-                        className="absolute inset-0 w-full h-full object-contain"
+                        className="absolute inset-0 w-full h-full object-cover"
                         onError={(e) => {
                           e.currentTarget.src = capHappyCoder;
                         }}

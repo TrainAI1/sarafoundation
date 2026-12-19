@@ -165,7 +165,7 @@ export default function Contact() {
           <img 
             src={contactContent.hero_image ? assetUrl(contactContent.hero_image) : communityWorkshop} 
             alt="Sara Foundation community"
-            className="w-full h-full object-contain"
+            className="w-full h-full object-cover"
             onError={(e) => { e.currentTarget.src = communityWorkshop; }}
           />
           <div className="absolute inset-0 bg-primary/85" />
@@ -341,7 +341,7 @@ export default function Contact() {
                    src={contactContent.team_image ? assetUrl(contactContent.team_image) : contactTeam}
                    alt="Sara Foundation Africa team members collaborating around a laptop"
                    loading="lazy"
-                   className="w-full h-40 md:h-56 object-contain"
+                   className="w-full h-40 md:h-56 object-cover"
                    onError={(e) => { e.currentTarget.src = contactTeam; }}
                  />
                 <div className="p-4 bg-card">

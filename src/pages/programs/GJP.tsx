@@ -143,7 +143,7 @@ export default function ProgramGJP() {
                   <img
                     src={heroImage}
                     alt="An EJP mentoring or knowledge session in progress"
-                    className="w-full max-h-64 md:max-h-80 object-contain"
+                    className="w-full max-h-64 md:max-h-80 object-cover"
                     loading="eager"
                     onError={(e) => {
                       e.currentTarget.src = mentorshipSession;
@@ -198,7 +198,7 @@ export default function ProgramGJP() {
                             src={activitiesFeatureImage}
                             alt=""
                             aria-hidden="true"
-                            className="absolute inset-0 w-full h-full object-contain"
+                            className="absolute inset-0 w-full h-full object-cover"
                             loading="lazy"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/75 to-primary/25" />
@@ -314,7 +314,7 @@ export default function ProgramGJP() {
                 <img
                   src={journeysImage}
                   alt="Graduates celebrating after completing their learning journey"
-                  className="w-full h-56 md:h-80 object-contain"
+                  className="w-full h-56 md:h-80 object-cover"
                   loading="lazy"
                   onError={(e) => {
                     e.currentTarget.src = graduatesCelebration;

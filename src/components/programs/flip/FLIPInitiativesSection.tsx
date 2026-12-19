@@ -110,7 +110,7 @@ export function FLIPInitiativesSection() {
                   src={image}
                   alt={imageAlt}
                   loading="lazy"
-                  className="w-full h-44 md:h-48 object-contain"
+                  className="w-full h-44 md:h-48 object-cover"
                 />
                 <div className="p-6 flex flex-col flex-1">
                   <span className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-accent/10 text-accent mb-4">
