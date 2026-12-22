@@ -39,11 +39,9 @@ import linkedinProfessionalDevelopment from "@/assets/success-stories/linkedin/l
 import linkedinWorkshopLeadership from "@/assets/success-stories/linkedin/linkedin-7.jpg.asset.json";
 import linkedinWorkshopBranding from "@/assets/success-stories/linkedin/linkedin-8.jpg.asset.json";
 import scintillaPartner from "@/assets/partners/scintilla.jpg";
-import farmilyPartner from "@/assets/partners/farmily.jpg";
 import alxPartner from "@/assets/partners/alx.png";
 import kadarabritePartner from "@/assets/partners/kadarabrite.png";
 import trainaiPartner from "@/assets/partners/trainai.png";
-import nanaadePartner from "@/assets/partners/nanaade.jpg";
 import platformhubPartner from "@/assets/partners/platformhub.jpg";
 import unilagLogo from "@/assets/logos/unilag.png";
 
@@ -562,9 +560,7 @@ const defaultPages: PageDef[] = [
       { key: "role", label: "Role", type: "text", placeholder: "" },
     ], defaultItem: { name: "", role: "" }, defaultItems: [
       { name: "Scintilla Africa", role: "Industry exposure and experiential learning opportunities" },
-      { name: "Farmily", role: "Host organisation for continued learning journeys" },
       { name: "Train AI", role: "EdTech platform supporting learners' journeys" },
-      { name: "Nanaade AI", role: "Work-readiness education support" },
     ]},
     { key: "footer_text", label: "Footer Text", type: "textarea", placeholder: "Sara Foundation is a London based Non-Profit Organization established by Africans to drive technology focused impact in Africa." },
   ]},
@@ -1081,11 +1077,9 @@ const defaultPages: PageDef[] = [
       { key: "type", label: "Partner Type", type: "text", placeholder: "" },
     ], defaultItem: { name: "", image: "", type: "" }, defaultItems: [
       { name: "Scintilla Innovations", image: scintillaPartner, type: "Innovation Partner" },
-      { name: "Farmily", image: farmilyPartner, type: "AgriTech Partner" },
       { name: "ALX", image: alxPartner, type: "Education Partner" },
       { name: "KàdàràBrite", image: kadarabritePartner, type: "Tech Partner" },
       { name: "Train AI", image: trainaiPartner, type: "EdTech Partner" },
-      { name: "Nanaade", image: nanaadePartner, type: "Creative Partner" },
       { name: "Platform Hub", image: platformhubPartner, type: "Community Partner" },
     ]},
     { key: "what_we_offer", label: "What We Offer", type: "list", itemLabel: "Item", itemFields: [
@@ -1142,11 +1136,9 @@ const defaultPages: PageDef[] = [
       { key: "tier", label: "Partner Tier", type: "text", placeholder: "" },
     ], defaultItem: { name: "", image: "", tier: "" }, defaultItems: [
       { name: "Scintilla Innovations", image: scintillaPartner, tier: "Strategic Partner" },
-      { name: "Farmily", image: farmilyPartner, tier: "Program Sponsor" },
       { name: "ALX", image: alxPartner, tier: "Education Partner" },
       { name: "KàdàràBrite", image: kadarabritePartner, tier: "Innovation Partner" },
       { name: "Train AI", image: trainaiPartner, tier: "EdTech Partner" },
-      { name: "Nanaade", image: nanaadePartner, tier: "Creative Partner" },
       { name: "Platform Hub", image: platformhubPartner, tier: "Community Partner" },
     ]},
     { key: "sponsor_benefits", label: "Sponsor Benefits", type: "list", itemLabel: "Benefit", itemFields: [

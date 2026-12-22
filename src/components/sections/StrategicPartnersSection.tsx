@@ -4,23 +4,20 @@ import { useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+import { shouldDisplayPartnerLogo } from "@/lib/partnerVisibility";
 
 // Fallback images for seeded partners without uploaded logos
 import scintillaImg from "@/assets/partners/scintilla.jpg";
-import familyImg from "@/assets/partners/farmily.jpg";
 import alxImg from "@/assets/partners/alx.png";
 import kadarabriteImg from "@/assets/partners/kadarabrite.png";
 import trainaiImg from "@/assets/partners/trainai.png";
-import nanaadeImg from "@/assets/partners/nanaade.png";
 import platformhubImg from "@/assets/partners/platformhub.png";
 
 const fallbackImages: Record<string, string> = {
   "Scintilla Innovations": scintillaImg,
-  "Farmily": familyImg,
   "ALX": alxImg,
   "KàdàràBrite": kadarabriteImg,
   "Train AI": trainaiImg,
-  "Nanaade": nanaadeImg,
   "Platform Hub": platformhubImg,
 };
 
@@ -41,6 +38,9 @@ export function StrategicPartnersSection() {
     },
     staleTime: 1000 * 60 * 5,
   });
+  const visiblePartners = partners.filter((partner) =>
+    shouldDisplayPartnerLogo(partner.name),
+  );
 
   const scroll = (direction: "left" | "right") => {
     if (scrollRef.current) {
@@ -52,7 +52,7 @@ export function StrategicPartnersSection() {
     }
   };
 
-  if (partners.length === 0) return null;
+  if (visiblePartners.length === 0) return null;
 
   return (
     <section className="py-10 md:py-16 bg-secondary/50">
@@ -90,7 +90,7 @@ export function StrategicPartnersSection() {
           className="flex gap-4 overflow-x-auto px-4 md:px-8 pb-4 snap-x snap-mandatory scrollbar-hide"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
-          {partners.map((partner) => {
+          {visiblePartners.map((partner) => {
             const imgSrc = partner.logo_url || fallbackImages[partner.name] || "";
             return (
               <div

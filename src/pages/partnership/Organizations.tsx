@@ -13,22 +13,19 @@ import {
 } from "@/components/ui/accordion";
 import { usePageContent } from "@/hooks/usePageContent";
 import { assetUrl } from "@/lib/assetUrl";
+import { shouldDisplayPartnerLogo } from "@/lib/partnerVisibility";
 
 import scintillaImg from "@/assets/partners/scintilla.jpg";
-import familyImg from "@/assets/partners/farmily.jpg";
 import alxImg from "@/assets/partners/alx.png";
 import kadarabriteImg from "@/assets/partners/kadarabrite.png";
 import trainaiImg from "@/assets/partners/trainai.png";
-import nanaadeImg from "@/assets/partners/nanaade.png";
 import platformhubImg from "@/assets/partners/platformhub.png";
 
 const strategicPartners = [
   { name: "Scintilla Innovations", image: scintillaImg, type: "Innovation Partner" },
-  { name: "Farmily", image: familyImg, type: "AgriTech Partner" },
   { name: "ALX", image: alxImg, type: "Education Partner" },
   { name: "KàdàràBrite", image: kadarabriteImg, type: "Tech Partner" },
   { name: "Train AI", image: trainaiImg, type: "EdTech Partner" },
-  { name: "Nanaade", image: nanaadeImg, type: "Creative Partner" },
   { name: "Platform Hub", image: platformhubImg, type: "Community Partner" },
 ];
 
@@ -92,7 +89,9 @@ export default function Organizations() {
   });
 
   const whatWeOffer = c.what_we_offer as typeof whatWeOfferDefault;
-  const partners = c.partners as typeof strategicPartners;
+  const partners = (c.partners as typeof strategicPartners).filter((partner) =>
+    shouldDisplayPartnerLogo(partner.name),
+  );
   const partnerCategories = (c.partner_categories as typeof partnerCategoriesDefault).map((item, i) => ({
     ...item,
     benefits: item.benefits.split("\n").map((b) => b.trim()).filter(Boolean),

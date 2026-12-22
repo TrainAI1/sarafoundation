@@ -2,10 +2,9 @@ import { Award, Handshake } from "lucide-react";
 import { usePageContent } from "@/hooks/usePageContent";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+import { shouldDisplayPartnerLogo } from "@/lib/partnerVisibility";
 import scintillaImg from "@/assets/partners/scintilla.png";
-import farmilyImg from "@/assets/partners/farmily.jpg";
 import trainaiImg from "@/assets/partners/trainai.png";
-import nanaadeImg from "@/assets/partners/nanaade.png";
 import alxImg from "@/assets/partners/alx.png";
 import kadarabriteImg from "@/assets/partners/kadarabrite.png";
 import platformhubImg from "@/assets/partners/platformhub.png";
@@ -15,10 +14,7 @@ const logoFallbacks: Record<string, string> = {
   "Scintilla Innovations": scintillaImg,
   "Scintilla Africa": scintillaImg,
   "Scintilla": scintillaImg,
-  "Farmily": farmilyImg,
   "Train AI": trainaiImg,
-  "Nanaade AI": nanaadeImg,
-  "Nanaade": nanaadeImg,
   "ALX": alxImg,
   "KàdàràBrite": kadarabriteImg,
   "Platform Hub": platformhubImg,
@@ -40,14 +36,14 @@ export function CAPRecognitionSection() {
     partners_title: "Strategic Partners",
     partners: [
       { name: "Scintilla Africa", role: "Industry exposure and experiential learning opportunities" },
-      { name: "Farmily", role: "Host organisation for continued learning journeys" },
       { name: "Train AI", role: "EdTech platform supporting learners' journeys" },
-      { name: "Nanaade AI", role: "Work-readiness education support" },
     ],
     footer_text: "Sara Foundation is a London based Non-Profit Organization established by Africans to drive technology focused impact in Africa, by fostering Diversity, Equity and Inclusion and developing the next generation of African tech innovators.",
   });
 
-  const partners = c.partners as { name: string; role: string }[];
+  const partners = (c.partners as { name: string; role: string }[]).filter(
+    (partner) => shouldDisplayPartnerLogo(partner.name),
+  );
 
   const { data: dbLogos = {} } = useQuery({
     queryKey: ["partners", "logos"],

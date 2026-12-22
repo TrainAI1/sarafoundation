@@ -13,22 +13,19 @@ import {
 } from "@/components/ui/accordion";
 import { usePageContent } from "@/hooks/usePageContent";
 import { assetUrl } from "@/lib/assetUrl";
+import { shouldDisplayPartnerLogo } from "@/lib/partnerVisibility";
 
 import scintillaImg from "@/assets/partners/scintilla.jpg";
-import familyImg from "@/assets/partners/farmily.jpg";
 import alxImg from "@/assets/partners/alx.png";
 import kadarabriteImg from "@/assets/partners/kadarabrite.png";
 import trainaiImg from "@/assets/partners/trainai.png";
-import nanaadeImg from "@/assets/partners/nanaade.png";
 import platformhubImg from "@/assets/partners/platformhub.png";
 
 const currentSponsors = [
   { name: "Scintilla Innovations", image: scintillaImg, tier: "Strategic Partner" },
-  { name: "Farmily", image: familyImg, tier: "Program Sponsor" },
   { name: "ALX", image: alxImg, tier: "Education Partner" },
   { name: "KàdàràBrite", image: kadarabriteImg, tier: "Innovation Partner" },
   { name: "Train AI", image: trainaiImg, tier: "EdTech Partner" },
-  { name: "Nanaade", image: nanaadeImg, tier: "Creative Partner" },
   { name: "Platform Hub", image: platformhubImg, tier: "Community Partner" },
 ];
 
@@ -113,7 +110,9 @@ export default function Sponsors() {
     benefits: item.benefits.split("\n").map((b) => b.trim()).filter(Boolean),
     ...(sponsorBenefitMeta[i] || sponsorBenefitMeta[sponsorBenefitMeta.length - 1]),
   }));
-  const sponsors = c.sponsors as typeof currentSponsors;
+  const sponsors = (c.sponsors as typeof currentSponsors).filter((sponsor) =>
+    shouldDisplayPartnerLogo(sponsor.name),
+  );
   const sponsorshipTiers = (c.sponsorship_tiers as typeof sponsorshipTiersDefault).map((tier) => ({
     ...tier,
     perks: tier.perks.split("\n").map((p) => p.trim()).filter(Boolean),
@@ -200,7 +199,7 @@ export default function Sponsors() {
                 ))}
               </div>
             </div>
-            <p className="text-center text-muted-foreground text-xs mt-3">Scroll horizontally to see all {currentSponsors.length} sponsors and partners →</p>
+            <p className="text-center text-muted-foreground text-xs mt-3">Scroll horizontally to see all {sponsors.length} sponsors and partners →</p>
           </div>
         </div>
       </section>
